@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MBAO Notre Priorité</title>
+
+<style>
+:root{--bleu:#4da6ff;--bleu-fonce:#003366}
+body{margin:0;font-family:Arial;background:#f4f8fb;color:#003366;scroll-behavior:smooth}
+
+/* Entête stylé */
+header{
+  background: linear-gradient(135deg, #4da6ff, #ffffff);
+  padding:40px 20px;
+  border-bottom-left-radius:25px;
+  border-bottom-right-radius:25px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.header-container{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+.logo{
+  width:120px;
+  border-radius:15px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.2);
+}
+.header-text h1{
+  font-size:2.5rem;
+  margin:0;
+  color:var(--bleu-fonce);
+}
+.header-text p{
+  font-size:1.1rem;
+  margin:5px 0;
+  color:#004080;
+  font-style:italic;
+}
+
+/* Navigation */
+nav{
+  background:#f4f8fb;
+  text-align:center;
+  padding:10px 0;
+  position:sticky;
+  top:0;
+  z-index:100;
+  box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+nav a{
+  margin:0 15px;
+  color:var(--bleu);
+  text-decoration:none;
+  font-weight:bold;
+  padding:5px 10px;
+  border-radius:5px;
+}
+nav a.active{
+  background:var(--bleu);
+  color:white;
+}
+
+/* Sections */
+section{max-width:1000px;margin:auto;padding:60px 20px}
+.card{background:white;padding:20px;border-radius:12px;margin-bottom:30px;box-shadow:0 4px 10px rgba(0,0,0,.1)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:15px}
+.gallery img, .album img, .shop-item img{
+  width:100%;
+  border-radius:10px;
+}
+.shop-item{
+  background:#eef6ff;
+  padding:10px;
+  border-radius:8px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+}
+.shop-item select, .shop-item span{margin-top:10px;}
+button.pay{
+  background:var(--bleu);
+  color:white;
+  border:none;
+  padding:10px;
+  cursor:pointer;
+  margin-top:10px;
+  border-radius:5px;
+}
+
+/* Footer */
+footer{
+  background:var(--bleu);
+  color:white;
+  text-align:center;
+  padding:20px;
+}
+
+/* Responsive */
+@media(max-width:600px){
+  .header-container{flex-direction:column;text-align:center}
+  .header-text h1{font-size:2rem}
+}
+</style>
+</head>
+
+<body>
+
+<!-- EN-TÊTE -->
+<header>
+  <div class="header-container"><img src="WhatsApp Image 2025-12-31 at 07.51.05 (1).jpeg" alt="Logo MBAO" class="logo">
+    <div class="header-text">
+      <h1>MBAO NOTRE PRIORITÉ</h1>
+      <p>« Toujours au service de l’humanité »</p>
+      <p style="font-size:1rem;margin-top:10px;">
+        📧 <a href="mailto:mbaonotrepriorite@gmail.com">mbaonotrepriorite@gmail.com</a> |
+        📞 <a href="https://wa.me/221774938305">77 493 83 05</a><br>
+        🏢 Grand Mbao, en face de la Pharmacie Grand Mbao
+      </p>
+    </div>
+  </div>
+</header>
+
+<!-- MENU FIXE -->
+<nav id="menu">
+  <a href="#presentation">Présentation</a>
+  <a href="#galerie">Galerie</a>
+
+  <a href="#bureau">Bureau</a>
+  <a href="#boutique">Boutique</a>
+</nav>
+
+<!-- PRÉSENTATION -->
+<section id="presentation">
+  <h2>Présentation</h2>
+  <div class="card">
+    <p>
+      <strong>MBAO Notre Priorité</strong> est un mouvement citoyen engagé pour la solidarité,
+      l’entraide et le développement communautaire.
+      Depuis sa création en Décembre 2022, le mouvement mène des actions sociales,
+      éducatives et humanitaires au service de la population ,mbaoise.
+    </p>
+  </div>
+</section>
+  <!-- ACTIVITÉS -->
+<section id="activites">
+<h2>Nos Activités</h2>
+<div class="grid">
+  <div class="card">Actions sociales & humanitaires</div>
+  <div class="card">Sensibilisation sanitaire</div>
+  <div class="card">Éducation & pédagogie</div>
+  <div class="card">Protection de l’environnement</div>
+</div>
+
+<!-- GALERIE -->
+<section id="galerie">
+<h2>Galerie</h2>
+<div class="grid gallery">
+  <img src="WhatsApp Image 2025-12-31 at 07.54.04.jpeg" alt="Photo 1">
+  <img src="WhatsApp Image 2025-12-31 at 07.54.04.jpeg" alt="Photo 2">
+  <img src="WhatsApp Image 2025-12-31 at 07.54.04.jpeg" alt="Photo 3">
+  <img src="WhatsApp Image 2025-12-31 at 07.54.04.jpeg" alt="Photo 4">
+</div>
+</section>
+
+</div>
+</section>
+
+<!-- BUREAU -->
+<section id="bureau">
+<h2>Membres du Bureau</h2>
+<div class="card">
+<ul>
+<li><strong>Président :</strong> Youssou Ndoye</li>
+<li><strong>Vice-président :</strong> Saliou Ndoye </li>
+<li><strong>Secrétaire général :</strong> Awa Cheikh Ndoye </li>
+<li><strong>Trésorier :</strong> Mamadou Lamine Seck </li>
+<li><strong>Commissaire aux comptes :</strong> Khadija Ndoye</li>
+<li><strong>Chargé des relations extérieures :</strong> Makhtar Seck</li>
+<li><strong>Chargé de la communication :</strong> Maguette Pouye </li>
+<li><strong>Président commission santé sociale :</strong> Mbaye Babacar Fall</li>
+<li><strong>Président commission pédagogique :</strong> Samba Laye Sarr</li>
+<li><strong>Présidente commission environnement :</strong> Ndeye Mbogne Kane </li>
+</ul>
+</div>
+</section>
+
+<!-- BOUTIQUE -->
+<section id="boutique">
+<h2>Boutique Officielle</h2>
+
+<div class="grid">
+
+<div class="shop-item">
+<img src="WhatsApp Image 2026-01-01 at 02.36.59.jpeg" alt="Pull MBAO">
+<h3>Pull MBAO</h3>
+<p>Prix : 10 000 FCFA</p>
+<p>Tailles : S – M – L – XL – XXL</p>
+<a href="https://wa.me/221774938305?text=Bonjour%20MBAO,%20je%20souhaite%20commander%20un%20Pull%20MBAO%2010000FCFA.%20Taille:%20___" target="_blank">
+<button class="pay">Commander via Wave</button></a>
+</div>
+
+<div class="shop-item">
+<img src="WhatsApp Image 2025-12-31 at 08.13.46.jpeg" alt="Tee-shirt MBAO">
+<h3>Tee-shirt MBAO</h3>
+<p>Prix : 5 000 FCFA</p>
+<p>Tailles : S – M – L – XL – XXL</p>
+<a href="https://wa.me/221774938305?text=Bonjour%20MBAO,%20je%20souhaite%20commander%20un%20Tee-shirt%20MBAO%205000FCFA.%20Taille:%20___" target="_blank">
+<button class="pay">Commander via Wave</button></a>
+</div>
+
+<div class="shop-item">
+<img src="WhatsApp Image 2025-12-31 at 08.11.14.jpeg" alt="Casquette MBAO">
+<h3>Casquette MBAO</h3>
+<p>Prix : 3 000 FCFA</p>
+<p>Taille : Unique ajustable</p>
+<a href="https://wa.me/221774938305?text=Bonjour%20MBAO,%20je%20souhaite%20commander%20une%20Casquette%20MBAO%203000FCFA" target="_blank">
+<button class="pay">Commander via Wave</button></a>
+</div>
+
+</div>
+
+<div class="card">
+<p>
+📱 Paiement via <strong>Wave / Orange Money</strong><br>
+Numéro : <strong>77 493 83 05</strong><br>
+✅ Après paiement, la commande est envoyée automatiquement sur WhatsApp.
+</p>
+</div>
+</section>
+
+<!-- REMERCIEMENT -->
+<footer>
+<p>
+🙏 Merci à tous les membres, partenaires et sympathisants du mouvement
+<strong>MBAO Notre Priorité</strong>.<br>
+Ensemble, continuons à servir l’humanité.
+</p>
+</footer>
+
+<script>
+// Menu highlight dynamique
+const sections = document.querySelectorAll("section");
+const menuLinks = document.querySelectorAll("nav a");
+
+window.addEventListener("scroll", () => {
+  let current = "";
+  sections.forEach(section => {
+    const sectionTop = section.offsetTop - 80;
+    if(pageYOffset >= sectionTop){
+      current = section.getAttribute("id");
+    }
+  });
+  menuLinks.forEach(link => {
+    link.classList.remove("active");
+    if(link.getAttribute("href") === "#" + current){
+      link.classList.add("active");
+    }
+  });
+});
+</script>
+
+</body>
+</html>
